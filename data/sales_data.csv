@@ -1,0 +1,11 @@
+Date,Product,Category,Sales,Region
+2023-01-01,Product A,Electronics,1200,North
+2023-01-01,Product B,Clothing,800,South
+2023-01-02,Product A,Electronics,1500,East
+2023-01-02,Product C,Home Goods,600,West
+2023-01-03,Product B,Clothing,900,North
+2023-01-03,Product D,Electronics,1100,South
+2023-01-04,Product C,Home Goods,750,East
+2023-01-04,Product A,Electronics,1300,West
+2023-01-05,Product D,Electronics,1000,North
+2023-01-05,Product B,Clothing,850,South
